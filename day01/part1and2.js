@@ -38,7 +38,9 @@ async function main() {
     
     // console.log(idsSortedByCount)
 
-    console.log(`Result = ${idsSortedByCount[0] * idsSortedByCount[1] * idsSortedByCount[2]}`);   
+    console.log(`Part1 Result = ${idsSortedByCount[0] * idsSortedByCount[1] * idsSortedByCount[2]}`)
+    const last = idsSortedByCount.length - 1
+    console.log(`Part2 Result = ${idsSortedByCount[last] * idsSortedByCount[last - 1] * idsSortedByCount[last - 2]}`)
 }
 
 main()
